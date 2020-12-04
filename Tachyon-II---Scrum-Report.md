@@ -1,5 +1,7 @@
 # Scrum Report
 
+***
+
 ## Sprint #1:
 
 ### Scrum Leader: Matthew Laidlaw
@@ -17,6 +19,8 @@ The specifications of the Tachyon II require it to be quite small. In order to f
 ### Scrum Record:
 The team had a little bit of trouble ramping up on this task, and there was a small lapse in communication between us and our project partner. Though, we were able to iron out the minimum required list of components. Our project partner reached out to the manufacturers of the Icicle Kit to verify if the list of components would be enough to boot Linux. We were also able to ramp up on the hardware and software tools necessary to work with this device.
 
+***
+
 ## Sprint #2:
 
 ### Scrum Leader: Logan Shuler
@@ -28,6 +32,8 @@ The team had a little bit of trouble ramping up on this task, and there was a sm
 * (All) - Both team members are responsible for completing this task individually, and making sure they are able to follow the given instructions and get the new Linux image booting on their individual Icicle Kit. This will help each of us prepare for the eventual task of loading the RapdiIO drivers into this Linux kernel.
 ### Scrum Record:
 Both team members were able to successfully build a Linux image and copy it onto the board. The instructions were fairly easy to follow with some slight holes in the documentation. Both team members collaborated to share their solutions to the documentation issues such as clarifying the method of configuring the Linux build system, and the prerequisite packages required to successfully build Linux.
+
+***
 
 ## Sprint #3 (Work-In-Progress):
 
