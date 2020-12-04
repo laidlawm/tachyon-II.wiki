@@ -39,7 +39,7 @@ Both team members were able to successfully build a Linux image and copy it onto
 * Debug any issues stopping RapidIO from compiling correctly or inserting into the built Linux kernel
 ### Member Tasks:
 * (All) - Each team member is responsible for completing all of these tasks on their individual Icicle Kit to verify that the RapidIO modules have been built correctly.
-* Matthew - Matthew will research how to build out-of-tree kernel modules
-* Logan - Logan will research how to use the Linux kernel build system.
+* Matthew - Matthew will research how to specifically build out-of-tree kernel modules
+* Logan - Logan will research how to generally use the Linux kernel build system.
 ### Scrum Record:
 Both team members are currently working on getting the RapidIO drivers built for RISC-V. At the moment, we are having trouble inserting the build modules into our Linux kernel. Seemingly, the kernel we are using is missing dependencies needed for these drivers. Our next step is to reach out to the company that ships our RISC-V Linux distribution and see if they can support us in any way, or provide a set of next steps.
